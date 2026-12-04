@@ -1,0 +1,25 @@
+{
+  "_aide": "Remplissez ce fichier, puis lancez npm run dev ou npm run build : tout le reste se met à jour tout seul. Laissez \"\" pour une info que vous n'avez pas : elle sera simplement masquée sur le site.",
+
+  "siteUrl": "https://lameconseil.com",
+  "gtmId": "",
+  "_gtmAide": "Format GTM-XXXXXXX (laissez vide tant que Tag Manager n'est pas créé : aucune balise ne sera chargée).",
+
+  "name": "La Maison de l’Expertise Comptable (LAMEC)",
+  "legalForm": "",
+  "capital": "",
+  "rc": "",
+  "ice": "",
+  "if": "",
+  "patente": "",
+  "cnss": "",
+  "cndp": "",
+
+  "address": "Lot Diamant Vert, Ichrak Center, B11, Office 35, Hay Hassani, Casablanca, Maroc",
+  "phone": "+212 662 732 532",
+  "phoneRaw": "+212662732532",
+  "email": "Contact@lameconseil.com",
+  "director": "Khalid LAMHAOUAR",
+  "directorTitle": "Expert-Comptable Associé",
+  "updated": "4 décembre 2026"
+}
